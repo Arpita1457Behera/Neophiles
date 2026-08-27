@@ -1443,3 +1443,48 @@ h2 {
     overflow: visible;
   }
 }
+
+/* =========================
+   FINAL MOBILE TEXT FIX
+========================= */
+
+@media (max-width: 600px) {
+
+  /* All large headings */
+  h1,
+  h2,
+  h3 {
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+  }
+
+  /* NEOPHILES headings wherever they appear */
+  .neophiles-title,
+  .event-title,
+  .hero-title,
+  .neophiles-heading {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: clamp(42px, 12vw, 72px);
+    letter-spacing: 2px;
+    padding: 0 8px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: visible;
+  }
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}

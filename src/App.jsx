@@ -50,7 +50,7 @@ function App() {
         <section className="welcome-card">
           <p className="eyebrow">✦ AN INVITATION AWAITS YOU ✦</p>
 
-          <h1>NEOPHILES</h1>
+          <h1 className="neophiles-title">NEOPHILES</h1>
 
           <div className="divider"></div>
 
@@ -150,7 +150,7 @@ function App() {
 
       <p className="presenting">THE SENIORS PROUDLY PRESENT</p>
 
-      <h1 className="event-title">NEOPHILES</h1>
+      <h1 className="event-title neophiles-title">NEOPHILES</h1>
 
       <p className="event-tagline">
         Where new beginnings turn into unforgettable memories.
@@ -353,7 +353,7 @@ function App() {
         Your presence will make the night even more special.
       </p>
 
-      <h2>NEOPHILES</h2>
+      <h2 className="neophiles-title">NEOPHILES</h2>
 
       <p className="final-subtitle">
         FRESHERS' CELEBRATION 2026
