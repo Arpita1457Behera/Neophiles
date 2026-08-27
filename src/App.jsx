@@ -96,7 +96,7 @@ function App() {
 
           <p className="dear-text">Dear</p>
 
-          <h1 className="person-name">{name},</h1>
+          <h1 className="person-name">{name}</h1>
 
           <div className="divider"></div>
 

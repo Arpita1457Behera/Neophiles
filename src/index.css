@@ -1451,3 +1451,27 @@ h2 {
     overflow: visible;
   }
 }
+
+/* =========================
+   MOBILE PERSONALIZED NAME
+========================= */
+
+@media (max-width: 600px) {
+
+  .dear-page {
+    width: 100%;
+    max-width: 100%;
+    padding: 55px 20px;
+    box-sizing: border-box;
+  }
+
+  .person-name {
+    font-size: clamp(48px, 15vw, 68px);
+    letter-spacing: 2px;
+    line-height: 0.95;
+    max-width: 100%;
+    overflow: visible;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+}
