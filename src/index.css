@@ -1421,70 +1421,33 @@ h2 {
   box-shadow: 0 18px 40px rgba(124, 58, 237, 0.5);
 }
 
-/* =========================
-   MOBILE NEOPHILES TITLE
-========================= */
-
-@media (max-width: 600px) {
-  .neophiles-title {
-    font-size: clamp(45px, 13vw, 75px);
-    letter-spacing: 3px;
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    text-align: center;
-    margin-left: 0;
-    margin-right: 0;
-    padding: 0;
-  }
-}
-@media (max-width: 600px) {
-  .neophiles-title {
-    overflow: visible;
-  }
-}
 
 /* =========================
-   FINAL MOBILE TEXT FIX
+   FINAL MOBILE NEOPHILES FIX
 ========================= */
 
 @media (max-width: 600px) {
 
-  /* All large headings */
-  h1,
-  h2,
-  h3 {
-    max-width: 100%;
-    box-sizing: border-box;
-    overflow-wrap: break-word;
-  }
-
-  /* NEOPHILES headings wherever they appear */
   .neophiles-title,
-  .event-title,
-  .hero-title,
-  .neophiles-heading {
+  .event-title {
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
     text-align: center;
-    font-size: clamp(42px, 12vw, 72px);
-    letter-spacing: 2px;
-    padding: 0 8px;
+
+    /* Keep NEOPHILES on ONE line */
+    white-space: nowrap;
+
+    /* Smaller size for phone screens */
+    font-size: clamp(34px, 10vw, 58px);
+
+    /* Less spacing so the whole word fits */
+    letter-spacing: 1px;
+
+    padding: 0;
     margin-left: auto;
     margin-right: auto;
+
     overflow: visible;
   }
-}
-
-html,
-body {
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-#root {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: hidden;
 }
