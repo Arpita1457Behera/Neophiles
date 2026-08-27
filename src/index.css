@@ -1420,3 +1420,26 @@ h2 {
   transform: translateY(-4px);
   box-shadow: 0 18px 40px rgba(124, 58, 237, 0.5);
 }
+
+/* =========================
+   MOBILE NEOPHILES TITLE
+========================= */
+
+@media (max-width: 600px) {
+  .neophiles-title {
+    font-size: clamp(45px, 13vw, 75px);
+    letter-spacing: 3px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+  }
+}
+@media (max-width: 600px) {
+  .neophiles-title {
+    overflow: visible;
+  }
+}
