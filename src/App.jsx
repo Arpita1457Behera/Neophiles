@@ -163,7 +163,7 @@ function App() {
           <span className="detail-icon">✦</span>
           <div>
             <p className="detail-label">DATE</p>
-            <h3>20th September 2026</h3>
+            <h3>4th October 2026</h3>
           </div>
         </div>
 
@@ -363,7 +363,7 @@ function App() {
 
         <div>
           <span>DATE : </span>
-          <strong>20th September 2026</strong>
+          <strong>4th October 2026</strong>
         </div>
 
         <div>
